@@ -57,8 +57,6 @@ newgrp docker
 **NOTE**
 
 During a login session, the ```newgrp``` command is used to change the current group ID. If the - flag is specified, the user's environment will be reinitialized as if the user had logged in; otherwise, the current environment, including the current working directory, will remain unchanged.
-# Quick Start Guide
-
 
 **Check the Docker version to ensure proper installation:**
 
