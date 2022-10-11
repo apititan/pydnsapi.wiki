@@ -121,6 +121,9 @@ Setting up a fully functional web server with automatically created and updated 
 
 Learn more about SWAG docker image read it's [documents](https://docs.linuxserver.io/general/swag) 
 
+## Create an A record in DNS
+
+You must set up an A record in your DNS server that points to the docker host where the DNS API container is being deployed. Our A record will be ```dnsapidemo.apititan.works``` in accordance with this guide.
 
 
 
